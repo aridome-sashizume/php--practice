@@ -11,9 +11,9 @@ PHPを用いて商品の価格や小計、消費税額、合計金額を計算�
 ## 学んだこと
 - PHPにおける変数定義、代入の仕方を学びました
 - JavaやPythonのようにデータ処理ができること（$~~で変数を定義）
-- echo処理で結果を出力　※echo処理を実施しなければ出力ｓれない
+- echo処理で結果を出力　※echoを実施しなければ出力されない
 
 ## 動作確認
-dockerを用いてWSL2のサーバを設定し、localhost:8000のポートを開く
-その上で以下でWebページにアクセスする。
+dockerを用いてWSL2のサーバを設定し、localhost:8000のポートを開く <br>
+その上で以下でWebページにアクセスする。 <br>
 http://localhost:8000/7-1-6_hands-on/practice/price_calculator.php にアクセス
